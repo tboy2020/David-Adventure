@@ -1,0 +1,15 @@
+# Private — not for the public repo
+.claude/
+MORNING-NOTES.md
+RESEARCH-BRIEFING.md
+SHEPHERDS-CARE.md
+phase0/
+style-test/
+david-2d-slice.html
+fishing.html
+
+# OS / tooling / scratch
+.DS_Store
+Thumbs.db
+*.log
+_syntax_check.js
